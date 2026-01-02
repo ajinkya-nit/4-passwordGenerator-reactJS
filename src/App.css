@@ -1,0 +1,68 @@
+#heading{
+  font-family: "Sekuya", system-ui;
+  font-weight: 1000;
+  font-style: normal;
+  background-color: aqua;
+  border-radius: 20px;
+  display: inline-block;
+  padding: 20px;
+  margin: 20px;
+}
+
+#outter{
+  text-align: center;
+}
+
+#bottomcontainer{
+  background-color: cadetblue;
+  padding: 2rem;
+  border: 3px solid cadetblue;
+  border-radius: 5px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+#passwordlayout input[type="text"] {
+  outline: none;
+  width: 80%;
+  background-color: #f9f9f9;
+  color: #333;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#passwordlayout button{
+  width: 18%;
+  outline: none;
+  border-radius: 0px 5px 5px 0px;
+  cursor: pointer;
+}
+
+#btncopied{
+  background-color: green;
+}
+
+#btncopy{
+  background-color: aqua;
+}
+
+#passwordlayout input[type="text"], button{
+  font-size: 16px;
+  border: none;
+  padding: 5px;
+}
+
+#slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+  padding: 2px;
+  margin: 3px;
+  cursor: pointer;
+}
